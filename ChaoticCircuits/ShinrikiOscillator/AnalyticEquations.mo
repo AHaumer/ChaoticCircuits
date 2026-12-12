@@ -32,8 +32,10 @@ equation
   vz=v1 - v2;
   iz=if abs(vz)<Vbt then 0 else sign(vz)*(a*(abs(vz) - Vbt) + b*(abs(vz) - Vbt)^3 + c*(abs(vz) - Vbt)^5);
   iNIC = if v1<-nicData.VLim then -nicData.VLim*nicData.gNeg + nicData.gPos*(v1 + nicData.VLim)
-     elseif v1>+nicData.VLim then +nicData.VLim*nicData.gNeg + nicData.gPos*(v1 - nicData.VLim)
-     else nicData.gNeg*v1;
+      elseif
+            v1>+nicData.VLim then +nicData.VLim*nicData.gNeg + nicData.gPos*(v1 - nicData.VLim)
+      else
+          nicData.gNeg*v1;
   annotation (Documentation(info="<html>
 <p>See documentation of the <a href=\"modelica://ChaoticCircuits.ShinrikiOscillator\">enclosing subpackage</a>.</p>
 </html>"), experiment(

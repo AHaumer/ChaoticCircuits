@@ -6,7 +6,7 @@ package ChaoticCircuits
    annotation (preferredView="info",
     version="2.5.0",
     versionDate="2025-xx-xx",
-    uses(Modelica(version="4.0.0")),
+    uses(Modelica(version="4.1.0")),
     Documentation(info="<html>
 <p>
 This is a library about chaotic systems. 
