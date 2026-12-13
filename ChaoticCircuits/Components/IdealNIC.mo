@@ -6,9 +6,9 @@ model IdealNIC "Ideal model of a negative impedance converter"
         true, Placement(transformation(extent={{-80,60},{-60,80}})));
 equation
   i = if v<-nicData.VLim then +nicData.ILim + nicData.gPos*(v + nicData.VLim)
-   elseif
+     elseif
          v>+nicData.VLim then -nicData.ILim + nicData.gPos*(v - nicData.VLim)
-   else
+     else
        nicData.gNeg*v;
   annotation (Icon(graphics={
         Line(points={{-90,0},{-70,0}}, color={0,0,255}),

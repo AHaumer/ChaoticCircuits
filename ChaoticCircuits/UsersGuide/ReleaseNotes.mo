@@ -3,8 +3,9 @@ class ReleaseNotes "Release Notes"
   extends Modelica.Icons.ReleaseNotes;
   annotation (preferredView="info",Documentation(info="<html>
 
-<h5>Version 2.5.0, 2025-xx-xx Anton Haumer</h5>
+<h5>Version 2.5.0, 2026-12-13 Anton Haumer</h5>
 <ul>
+  <li>Imported new OpAmp from upcomung MSL version</li>
   <li>Implemented dynamic diode parameter record</li>
 </ul>
 

@@ -3,6 +3,7 @@ TestDynamicDiode
 TestZenerDiodePair
 SimpleTransistorCharacteristic
 OpAmpRiseTime
+NewOpAmpRiseTime
 TestAmplifier
 TestIntegrator
 TestMultiplier
