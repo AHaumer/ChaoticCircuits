@@ -4,7 +4,7 @@ package ChaoticCircuits
   import Modelica.Units.SI;
 
    annotation (preferredView="info",
-    version="2.6.1 dev",
+    version="2.5.1",
     versionDate="2026-12-14",
     uses(Modelica(version="4.1.0")),
     Documentation(info="<html>
