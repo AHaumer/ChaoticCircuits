@@ -15,7 +15,7 @@ record ChuaData "Parameter for Chuas diode"
   parameter SI.Conductance Ga=nicData1.gNeg + nicData2.gNeg "Inner slope"
     annotation(Dialog(group="Results"));
   parameter SI.Conductance Gb=if nicData1.VLim<nicData2.VLim
-       then
+        then
          nicData1.gPos + nicData2.gNeg else nicData1.gNeg + nicData2.gPos "Intermediate slope"
     annotation(Dialog(group="Results"));
   parameter SI.Conductance Gc=nicData1.gPos + nicData2.gPos "Outer slope"

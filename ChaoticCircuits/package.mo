@@ -5,7 +5,7 @@ package ChaoticCircuits
 
    annotation (preferredView="info",
     version="2.5.0",
-    versionDate="2026-12-13",
+    versionDate="2026-12-14",
     uses(Modelica(version="4.1.0")),
     Documentation(info="<html>
 <p>

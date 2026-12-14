@@ -1,0 +1,3 @@
+time
+opAmp.v_in
+opAmp.v_out
